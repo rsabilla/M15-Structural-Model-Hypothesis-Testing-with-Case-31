@@ -647,8 +647,8 @@ To make this stronger, I'd want **a better Operational Effectiveness scale** (se
 
 ## Appendix: Reproducibility and Publication Links {.unnumbered}
 
--   [GitHub Repository](https://github.com/rsabilla/M15-Structural-Model-Case31)
--   [GitHub Pages: Published Report](https://rsabilla.github.io/M15-Structural-Model-Case31/)
+-   [GitHub Repository](https://github.com/rsabilla/M15-Structural-Model-Hypothesis-Testing-with-Case-31)
+-   [GitHub Pages: Published Report](https://rsabilla.github.io/M15-Structural-Model-Hypothesis-Testing-with-Case-31/)
 
 ```{r}
 #| label: session
